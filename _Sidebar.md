@@ -1,0 +1,1 @@
+![Truncate Text WordPress Plugin](https://natechisley.com/wp-content/uploads/2023/02/icon-512x512-1.png)

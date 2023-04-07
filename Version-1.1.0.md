@@ -1,0 +1,1 @@
+The plugin has been updated for compatibility with WordPress 6.2
